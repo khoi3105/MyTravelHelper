@@ -1,0 +1,13 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Hugging Face cache (do NOT commit downloaded models)
+.cache/
+*.safetensors
+*.bin
+*.pt
