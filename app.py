@@ -64,10 +64,10 @@ def ensure_models_loaded() -> None:
 ensure_models_loaded()
 
 SENTIMENT_BADGES = {
-    "positive": ("Tích cực", "green"),
-    "neutral": ("Trung lập", "orange"),
-    "negative": ("Tiêu cực", "red"),
-    "not_mentioned": ("Không đề cập", "gray"),
+    "positive": ("🟢 Tích cực", "green"),
+    "neutral": ("🟡 Trung lập", "orange"),
+    "negative": ("🔴 Tiêu cực", "red"),
+    "not_mentioned": ("⚪ Không đề cập", "gray"),
 }
 
 ENTITY_COLORS = {
